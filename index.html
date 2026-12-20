@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Гедуко — картинг-клуб в Кабардино-Балкарии</title>
+    <meta
+      name="description"
+      content="Картинг в Кишпеке. Шесть конфигураций открытой трассы, взрослые и подростковые карты, школа пилотирования. Выберите заезд в Гедуко."
+    />
+    <meta name="theme-color" content="#090a0d" />
+    <link rel="icon" href="/geduko-karting/g.svg" />
+    <link rel="preload" as="image" href="/geduko-karting/hero.webp" fetchpriority="high" />
+    <script type="module" crossorigin src="/geduko-karting/assets/index-DTl-lu19.js"></script>
+    <link rel="stylesheet" crossorigin href="/geduko-karting/assets/index-DsjHaPkb.css">
+  </head>
+  <body>
+    <main>
+      <section class="hero" id="start">
+        <div class="back">
+          <img src="/geduko-karting/hero.webp" alt="" fetchpriority="high" />
+          <div class="streak"></div>
+        </div>
+        <header>
+          <a class="logo" href="#start" aria-label="Гедуко, начало"
+            ><img src="/geduko-karting/g.svg" alt="" /><span>GEDUKO<small>KARTING</small></span></a
+          >
+          <nav>
+            <a href="#track">Трасса</a><a href="#karts">Карты</a><a href="#prices">Цены</a
+            ><a href="#school">Школа</a><a href="#contacts">Контакты</a>
+          </nav>
+          <div class="tools">
+            <a class="phone" href="tel:+79280759585" aria-label="Позвонить в клуб"
+              ><i data-icon="phone"></i><span>+7 928 075-95-85</span></a
+            ><button class="round menu" data-open="menu" aria-label="Меню"><b></b><b></b></button>
+          </div>
+        </header>
+        <div class="intro">
+          <h1>
+            <span class="kicker"><em></em>Картинг-клуб</span> <span class="word">Гедуко</span>
+          </h1>
+          <a class="location" href="#contacts"><i data-icon="map-pin"></i>Кабардино-Балкария, с. Кишпек</a>
+          <div class="actions">
+            <button class="cta" data-open="book">
+              Забронировать заезд <i data-icon="arrow-up-right"></i>
+            </button>
+            <button class="live" data-open="live">
+              <span class="round"><i data-icon="play"></i></span>Трансляция
+            </button>
+          </div>
+        </div>
+        <div class="dash">
+          <div class="stats">
+            <div>
+              <strong>950 <small>м</small></strong
+              >Длина трассы
+            </div>
+            <div>
+              <strong>80 <small>км/ч</small></strong
+              >Макс. скорость
+            </div>
+            <div>
+              <strong>8 <small>мин</small></strong
+              >Время заезда
+            </div>
+          </div>
+          <a class="round down" href="#track" aria-label="Перейти к трассе"><i data-icon="arrow-down"></i></a>
+          <a href="#track" class="mini" aria-label="Посмотреть трассу в 3D"
+            ><svg viewBox="145 44 510 357" aria-hidden="true">
+              <path />
+              <circle r="14" /></svg
+            ><span>Трасса в 3D <i data-icon="arrow-up-right"></i></span
+          ></a>
+        </div>
+      </section>
+
+      <section class="track block" id="track">
+        <div class="info reveal">
+          <span class="kicker"><em></em>01 / Трасса</span>
+          <h2>Шесть<br />маршрутов</h2>
+          <p>
+            От 650 до 950 метров на открытом воздухе. Выберите конфигурацию и проследите за картом на каждом
+            повороте.
+          </p>
+          <div class="routes" role="group" aria-label="Конфигурация трассы"></div>
+          <a class="line" href="https://panorama07.ru/karting/" target="_blank" rel="noopener"
+            >Виртуальный тур <i data-icon="arrow-up-right"></i
+          ></a>
+        </div>
+        <figure class="iso-plate" aria-label="Интерактивная модель трассы">
+          <div
+            id="stage"
+            tabindex="0"
+            role="group"
+            aria-label="Вращение мышью или стрелками влево и вправо"
+          ></div>
+          <figcaption>
+            <span class="hint"><i data-icon="move"></i> Вращайте трассу</span>
+            <div>
+              <button class="round" id="rotate" aria-label="Вернуть вид">
+                <i data-icon="rotate-ccw"></i></button
+              ><button class="round" id="pause" aria-label="Пауза"><i data-icon="pause"></i></button>
+            </div>
+            <output>Круг 0%</output>
+          </figcaption>
+        </figure>
+      </section>
+
+      <section class="fleet block" id="karts">
+        <div class="info reveal">
+          <span class="kicker"><em></em>02 / Карты</span>
+          <div class="switch">
+            <button aria-pressed="true">Взрослый</button><button aria-pressed="false">Подростковый</button>
+          </div>
+          <div id="model" aria-live="polite"></div>
+          <button class="cta" data-open="book">Выбрать заезд <i data-icon="arrow-up-right"></i></button>
+        </div>
+        <div class="machine">
+          <span aria-hidden="true">01</span><img src="/geduko-karting/rt8.webp" loading="lazy" alt="Карт Sodi RT8" />
+        </div>
+      </section>
+
+      <section id="prices" class="block prices">
+        <div class="reveal">
+          <span class="kicker"><em></em>03 / Цены</span>
+          <h2>Стоимость<br />заезда</h2>
+          <p>
+            В цену входят инструктаж, экипировка и 8 минут на трассе. Приезжайте за 20–30 минут до старта.
+          </p>
+        </div>
+        <div class="rates reveal">
+          <table>
+            <thead>
+              <tr>
+                <th>Карт</th>
+                <th>Будни</th>
+                <th>Выходные<br />и праздники</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>Взрослый<small>от 155 см</small></th>
+                <td>900 ₽</td>
+                <td>1 200 ₽</td>
+              </tr>
+              <tr>
+                <th>Подростковый<small>135–155 см</small></th>
+                <td>700 ₽</td>
+                <td>900 ₽</td>
+              </tr>
+            </tbody>
+          </table>
+          <button class="cta" data-open="book">Забронировать заезд <i data-icon="arrow-up-right"></i></button>
+        </div>
+      </section>
+      <section id="school" class="club">
+        <article>
+          <img src="/geduko-karting/duel.webp" loading="lazy" alt="Заезд в клубе Гедуко" />
+          <div class="reveal">
+            <span class="kicker"><em></em>04 / Школа</span>
+            <h2>Школа<br />картинга</h2>
+            <p>
+              Тренировки для детей и взрослых. Учимся управлять картом в поворотах, выбирать траекторию и
+              обгонять соперников.
+            </p>
+            <a
+              class="line"
+              href="https://wa.me/79280759585?text=Хочу%20узнать%20расписание%20школы%20картинга"
+              target="_blank"
+              rel="noopener"
+              >Узнать расписание <i data-icon="arrow-up-right"></i
+            ></a>
+          </div>
+        </article>
+        <article id="events">
+          <img src="/geduko-karting/race.webp" loading="lazy" alt="Пилоты клуба на пьедестале" />
+          <div class="reveal">
+            <span class="kicker"><em></em>05 / Мероприятия</span>
+            <h2>Гонка<br />для своих</h2>
+            <p>
+              Отметьте день рождения, соберите коллег на корпоратив или устройте любительский турнир с
+              друзьями.
+            </p>
+            <a
+              class="line"
+              href="https://wa.me/79280759585?text=Хочу%20организовать%20мероприятие%20в%20Гедуко"
+              target="_blank"
+              rel="noopener"
+              >Обсудить мероприятие <i data-icon="arrow-up-right"></i
+            ></a>
+          </div>
+        </article>
+      </section>
+      <section class="block questions" id="faq">
+        <div class="reveal">
+          <span class="kicker"><em></em>06 / Вопросы</span>
+          <h2>Перед<br />стартом</h2>
+        </div>
+        <div class="reveal">
+          <details>
+            <summary>Нужны ли водительские права?</summary>
+            <p>
+              Нет. Перед первым заездом инструктор объяснит, как управлять картом и что означают флаги
+              маршалов.
+            </p>
+          </details>
+          <details>
+            <summary>Можно приехать с ребёнком?</summary>
+            <p>
+              Для детей от 4 лет есть отдельная детская трасса. При росте от 135 см можно выбрать подростковый
+              карт, от 155 см — взрослый.
+            </p>
+          </details>
+          <details>
+            <summary>Что надеть на заезд?</summary>
+            <p>
+              Выберите удобную одежду и закрытую обувь на плоской подошве. Шлем, защиту и комбинезон выдадут в
+              клубе.
+            </p>
+          </details>
+          <details>
+            <summary>Сколько кругов я успею проехать?</summary>
+            <p>
+              Один заезд длится 8 минут. За это время обычно проезжают от 9 до 12 кругов в зависимости от
+              темпа и конфигурации трассы.
+            </p>
+          </details>
+        </div>
+      </section>
+      <footer id="contacts">
+        <span class="kicker"><em></em>07 / Контакты</span>
+        <a class="bigphone" href="tel:+79280759585">+7 928 075-95-85</a>
+        <div class="address">
+          <p>Кабардино-Балкария, с. Кишпек<br />ул. Набережная, 33</p>
+          <p>Ежедневно<br />с 10:00 до 21:00</p>
+          <a
+            class="cta"
+            href="https://yandex.ru/maps/?rtext=~43.6645314,43.6590279&amp;rtt=auto"
+            target="_blank"
+            rel="noopener"
+            >Построить маршрут <i data-icon="arrow-up-right"></i
+          ></a>
+        </div>
+        <div class="end">
+          <span>© Картинг-клуб «Гедуко»</span
+          ><a class="round" href="#start" aria-label="Наверх"><i data-icon="arrow-up"></i></a>
+        </div>
+      </footer>
+    </main>
+
+    <dialog id="menu" aria-label="Меню"><div class="links"></div></dialog>
+    <dialog id="live" aria-label="Трансляция трассы">
+      <span class="kicker"><em></em>Трансляция трассы</span>
+      <div class="video"></div>
+      <a
+        class="line"
+        target="_blank"
+        rel="noopener"
+        href="https://ipeye.ru/ipeye_service/api/iframe.php?iframe_player=1&amp;dev=b03f6521ceab4ee289d62b57fad87135&amp;autoplay=0&amp;archive=1"
+        >Открыть в IPEYE <i data-icon="arrow-up-right"></i
+      ></a>
+    </dialog>
+    <dialog id="book" aria-labelledby="bookTitle">
+      <span class="kicker" id="bookTitle"><em></em>Заявка на заезд</span>
+      <form>
+        <div class="fields">
+          <label>Дата<input required type="date" name="date" /></label
+          ><label>Время в клубе<select required name="time"></select></label>
+        </div>
+        <div class="fields">
+          <label>Взрослые<input type="number" name="adult" min="0" value="1" required /></label>
+          <label>Подростки<input type="number" name="junior" min="0" value="0" required /></label>
+        </div>
+        <p>Отправьте заявку в WhatsApp. Администратор клуба подтвердит время и стоимость заезда.</p>
+        <button class="cta">Перейти в WhatsApp <i data-icon="arrow-up-right"></i></button>
+        <a class="phone" href="tel:+79280759585"><i data-icon="phone"></i>+7 928 075-95-85</a>
+      </form>
+    </dialog>
+  </body>
+</html>
