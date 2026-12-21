@@ -11,8 +11,8 @@
     <meta name="theme-color" content="#090a0d" />
     <link rel="icon" href="/geduko-karting/g.svg" />
     <link rel="preload" as="image" href="/geduko-karting/hero.webp" fetchpriority="high" />
-    <script type="module" crossorigin src="/geduko-karting/assets/index-CqKWw5PA.js"></script>
-    <link rel="stylesheet" crossorigin href="/geduko-karting/assets/index-Dg5ssSRS.css">
+    <script type="module" crossorigin src="/geduko-karting/assets/index-C-FTdilQ.js"></script>
+    <link rel="stylesheet" crossorigin href="/geduko-karting/assets/index-1eJ9bqco.css">
   </head>
   <body>
     <main>
@@ -116,17 +116,31 @@
           <button class="cta" data-open="book">Выбрать заезд <i data-icon="arrow-up-right"></i></button>
         </div>
         <div class="machine">
-  <div class="turntable" role="group" aria-label="Обзор карта. Вращайте мышью или стрелками, Home возвращает исходный вид.">
-   <img src="/geduko-karting/rt8.webp" alt="Карт Sodi RT8" loading="lazy">
-  </div>
-  <div class="viewbar">
-   <button class="round view-prev" aria-label="Предыдущий ракурс"><i data-icon="arrow-left"></i></button>
-   <div aria-live="polite"><small class="camera-index"></small><b class="camera-name"></b></div>
-   <button class="round view-next" aria-label="Следующий ракурс"><i data-icon="arrow-right"></i></button>
-   <span><i data-icon="move"></i> Вращайте карт</span>
-   <button class="round view-reset" aria-label="Вернуть общий вид"><i data-icon="rotate-ccw"></i></button>
-  </div>
- </div>
+          <div
+            class="turntable"
+            role="group"
+            aria-label="Обзор карта. Вращайте мышью или стрелками, Home возвращает исходный вид."
+          >
+            <img src="/geduko-karting/rt8.webp" alt="Карт Sodi RT8" loading="lazy" />
+          </div>
+          <div class="parts" role="group" aria-label="Ракурсы карта">
+            <button>Весь карт</button><button>Колесо</button><button>Руль</button><button>Мотор</button
+            ><button>Ось</button>
+          </div>
+          <div class="viewbar">
+            <button class="round view-prev" aria-label="Предыдущий ракурс">
+              <i data-icon="arrow-left"></i>
+            </button>
+            <div aria-live="polite"><small class="camera-index"></small><b class="camera-name"></b></div>
+            <button class="round view-next" aria-label="Следующий ракурс">
+              <i data-icon="arrow-right"></i>
+            </button>
+            <span><i data-icon="move"></i> Вращайте карт</span>
+            <button class="round view-reset" aria-label="Вернуть общий вид">
+              <i data-icon="rotate-ccw"></i>
+            </button>
+          </div>
+        </div>
       </section>
 
       <section id="prices" class="block prices">
