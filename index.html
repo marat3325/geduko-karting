@@ -11,8 +11,8 @@
     <meta name="theme-color" content="#090a0d" />
     <link rel="icon" href="/geduko-karting/g.svg" />
     <link rel="preload" as="image" href="/geduko-karting/hero.webp" fetchpriority="high" />
-    <script type="module" crossorigin src="/geduko-karting/assets/index-C79drbXJ.js"></script>
-    <link rel="stylesheet" crossorigin href="/geduko-karting/assets/index-1eJ9bqco.css">
+    <script type="module" crossorigin src="/geduko-karting/assets/index-CYn3RAKj.js"></script>
+    <link rel="stylesheet" crossorigin href="/geduko-karting/assets/index-YBJ68hbz.css">
   </head>
   <body>
     <main>
@@ -116,6 +116,19 @@
           <button class="cta" data-open="book">Выбрать заезд <i data-icon="arrow-up-right"></i></button>
         </div>
         <div class="machine">
+          <button class="inspect" aria-haspopup="dialog">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-width="2"
+              aria-hidden="true"
+            >
+              <path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6" />
+            </svg>
+            На весь экран
+          </button>
           <div
             class="turntable"
             role="group"
@@ -125,7 +138,7 @@
           </div>
           <div class="parts" role="group" aria-label="Ракурсы карта">
             <button>Весь карт</button><button>Колесо</button><button>Руль</button><button>Мотор</button
-            ><button>Ось</button>
+            ><button>Ось</button><button>Обвес</button><button>Кресло</button>
           </div>
           <div class="viewbar">
             <button class="round view-prev" aria-label="Предыдущий ракурс">
@@ -142,6 +155,16 @@
           </div>
         </div>
       </section>
+      <dialog id="inspector" aria-labelledby="inspection-title">
+        <div class="inspection-top">
+          <b id="inspection-title"></b>
+          <div class="magnify">
+            <button aria-label="Отдалить">−</button>
+            <button aria-label="Исходный масштаб" class="scale">100%</button>
+            <button aria-label="Приблизить">+</button>
+          </div>
+        </div>
+      </dialog>
 
       <section id="prices" class="block prices">
         <div class="reveal">
