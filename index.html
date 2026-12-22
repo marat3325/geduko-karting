@@ -11,8 +11,8 @@
     <meta name="theme-color" content="#090a0d" />
     <link rel="icon" href="/geduko-karting/g.svg" />
     <link rel="preload" as="image" href="/geduko-karting/hero.webp" fetchpriority="high" />
-    <script type="module" crossorigin src="/geduko-karting/assets/index-D3y53vkv.js"></script>
-    <link rel="stylesheet" crossorigin href="/geduko-karting/assets/index-DK1gKHmt.css">
+    <script type="module" crossorigin src="/geduko-karting/assets/index-BqiTZ7Fv.js"></script>
+    <link rel="stylesheet" crossorigin href="/geduko-karting/assets/index-ColFUUVK.css">
   </head>
   <body>
     <main>
@@ -37,7 +37,8 @@
         </header>
         <div class="intro">
           <h1>
-            <span class="kicker"><em></em>Картинг-клуб</span> <span class="word">Гедуко</span>
+            <span class="kicker"><em></em>Картинг-клуб</span>
+            <span class="word">Гедуко</span>
           </h1>
           <a class="location" href="#contacts"><i data-icon="map-pin"></i>Кабардино-Балкария, с. Кишпек</a>
           <div class="actions">
@@ -99,7 +100,9 @@
             <div>
               <button class="round" id="rotate" aria-label="Вернуть вид">
                 <i data-icon="rotate-ccw"></i></button
-              ><button class="round" id="pause" aria-label="Пауза"><i data-icon="pause"></i></button>
+              ><button class="round" id="pause" aria-label="Пауза">
+                <i data-icon="pause"></i>
+              </button>
             </div>
             <output>Круг 0%</output>
           </figcaption>
@@ -116,23 +119,7 @@
           <button class="cta" data-open="book">Выбрать заезд <i data-icon="arrow-up-right"></i></button>
         </div>
         <div class="machine">
-          <button class="explode" aria-pressed="false" aria-label="Разобрать карт">
-            <svg
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.8"
-              stroke-linejoin="round"
-              stroke-linecap="round"
-              aria-hidden="true"
-            >
-              <path d="m3 8 9-4 9 4-9 4z" />
-              <path d="m3 12 9 4 9-4" />
-              <path d="m3 16 9 4 9-4" />
-            </svg>
-            <span>Разобрать</span>
-          </button>
-          <button class="inspect" aria-haspopup="dialog">
+          <button class="inspect" aria-haspopup="dialog" title="На весь экран" aria-label="На весь экран">
             <svg
               viewBox="0 0 24 24"
               fill="none"
@@ -143,7 +130,6 @@
             >
               <path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6" />
             </svg>
-            На весь экран
           </button>
           <div
             class="turntable"
@@ -151,23 +137,6 @@
             aria-label="Обзор карта. Вращайте мышью или стрелками, Home возвращает исходный вид."
           >
             <img src="/geduko-karting/rt8.webp" alt="Карт Sodi RT8" loading="lazy" />
-          </div>
-          <div class="parts" role="group" aria-label="Ракурсы карта">
-            <button>Весь карт</button><button>Колесо</button><button>Руль</button><button>Мотор</button
-            ><button>Ось</button><button>Обвес</button><button>Кресло</button>
-          </div>
-          <div class="viewbar">
-            <button class="round view-prev" aria-label="Предыдущий ракурс">
-              <i data-icon="arrow-left"></i>
-            </button>
-            <div aria-live="polite"><small class="camera-index"></small><b class="camera-name"></b></div>
-            <button class="round view-next" aria-label="Следующий ракурс">
-              <i data-icon="arrow-right"></i>
-            </button>
-            <span><i data-icon="move"></i> Вращайте карт</span>
-            <button class="round view-reset" aria-label="Вернуть общий вид">
-              <i data-icon="rotate-ccw"></i>
-            </button>
           </div>
         </div>
       </section>
